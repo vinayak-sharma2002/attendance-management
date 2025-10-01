@@ -251,7 +251,7 @@ const AdminDashboard = () => {
     }
   };
 
-  const filteredAttendance = selectedEmployee 
+  const filteredAttendance = selectedEmployee && selectedEmployee !== 'all'
     ? attendanceRecords.filter(record => record.employee_id === selectedEmployee)
     : attendanceRecords;
 
