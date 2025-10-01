@@ -588,7 +588,7 @@ const AdminDashboard = () => {
               <form onSubmit={handleMarkLeave} className="space-y-4 max-w-md">
                 <div className="space-y-2">
                   <Label htmlFor="leave_employee">Employee</Label>
-                  <Select data-testid="leave-employee-select" value={leaveForm.employee_id} onValueChange={(value) => setLeaveForm({...leaveForm, employee_id: value})}>
+                  <Select data-testid="leave-employee-select" value={leaveForm.employee_id || undefined} onValueChange={(value) => setLeaveForm({...leaveForm, employee_id: value})}>
                     <SelectTrigger>
                       <SelectValue placeholder="Select employee" />
                     </SelectTrigger>
