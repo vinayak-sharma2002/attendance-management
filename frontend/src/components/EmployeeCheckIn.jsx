@@ -198,7 +198,7 @@ const EmployeeCheckIn = () => {
               <User className="h-4 w-4" />
               Select Employee
             </label>
-            <Select data-testid="employee-select" value={selectedEmployee} onValueChange={setSelectedEmployee}>
+            <Select data-testid="employee-select" value={selectedEmployee || undefined} onValueChange={setSelectedEmployee}>
               <SelectTrigger className="w-full">
                 <SelectValue placeholder="Choose an employee" />
               </SelectTrigger>
