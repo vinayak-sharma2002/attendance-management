@@ -358,12 +358,12 @@ const AdminDashboard = () => {
                   </CardTitle>
                   <CardDescription>View and manage employee attendance</CardDescription>
                 </div>
-                <Select value={selectedEmployee} onValueChange={setSelectedEmployee}>
+                <Select value={selectedEmployee || undefined} onValueChange={setSelectedEmployee}>
                   <SelectTrigger className="w-64">
                     <SelectValue placeholder="Filter by employee" />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="">All Employees</SelectItem>
+                    <SelectItem value="all">All Employees</SelectItem>
                     {employees.map((employee) => (
                       <SelectItem key={employee.id} value={employee.id}>
                         {employee.name}
