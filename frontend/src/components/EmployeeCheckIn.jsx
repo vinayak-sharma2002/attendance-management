@@ -37,8 +37,8 @@ const generateDeviceFingerprint = () => {
 const EmployeeCheckIn = () => {
   const [employees, setEmployees] = useState([]);
   const [sites, setSites] = useState([]);
-  const [selectedEmployee, setSelectedEmployee] = useState('');
-  const [selectedSite, setSelectedSite] = useState('');
+  const [selectedEmployee, setSelectedEmployee] = useState(null);
+  const [selectedSite, setSelectedSite] = useState(null);
   const [currentLocation, setCurrentLocation] = useState(null);
   const [isCheckedIn, setIsCheckedIn] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
