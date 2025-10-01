@@ -26,7 +26,7 @@ const AdminDashboard = () => {
   const [employees, setEmployees] = useState([]);
   const [sites, setSites] = useState([]);
   const [attendanceRecords, setAttendanceRecords] = useState([]);
-  const [selectedEmployee, setSelectedEmployee] = useState('');
+  const [selectedEmployee, setSelectedEmployee] = useState(null);
   const [isLoading, setIsLoading] = useState(false);
   
   // Forms state
