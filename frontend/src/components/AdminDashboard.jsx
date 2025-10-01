@@ -615,7 +615,7 @@ const AdminDashboard = () => {
 
                 <div className="space-y-2">
                   <Label htmlFor="leave_type">Leave Type</Label>
-                  <Select data-testid="leave-type-select" value={leaveForm.leave_type || undefined} onValueChange={(value) => setLeaveForm({...leaveForm, leave_type: value})}>
+                  <Select data-testid="leave-type-select" value={leaveForm.leave_type || ""} onValueChange={(value) => setLeaveForm({...leaveForm, leave_type: value})}>
                     <SelectTrigger>
                       <SelectValue placeholder="Select leave type" />
                     </SelectTrigger>
