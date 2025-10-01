@@ -184,7 +184,7 @@ const AdminDashboard = () => {
       });
       
       toast.success('Leave marked successfully');
-      setLeaveForm({ employee_id: '', date: '', leave_type: '' });
+      setLeaveForm({ employee_id: null, date: '', leave_type: null });
       setShowLeaveDialog(false);
       fetchAttendanceRecords();
     } catch (error) {
