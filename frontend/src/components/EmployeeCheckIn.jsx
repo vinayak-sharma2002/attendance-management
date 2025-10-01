@@ -218,7 +218,7 @@ const EmployeeCheckIn = () => {
               <Building className="h-4 w-4" />
               Select Site
             </label>
-            <Select data-testid="site-select" value={selectedSite} onValueChange={setSelectedSite}>
+            <Select data-testid="site-select" value={selectedSite || undefined} onValueChange={setSelectedSite}>
               <SelectTrigger className="w-full">
                 <SelectValue placeholder="Choose a site" />
               </SelectTrigger>
