@@ -32,7 +32,7 @@ const AdminDashboard = () => {
   // Forms state
   const [newEmployee, setNewEmployee] = useState('');
   const [newSite, setNewSite] = useState({ name: '', latitude: '', longitude: '' });
-  const [leaveForm, setLeaveForm] = useState({ employee_id: '', date: '', leave_type: '' });
+  const [leaveForm, setLeaveForm] = useState({ employee_id: null, date: '', leave_type: null });
   const [passwordForm, setPasswordForm] = useState({ old_password: '', new_password: '', confirm_password: '' });
   const [showPasswords, setShowPasswords] = useState({ old: false, new: false, confirm: false });
 
