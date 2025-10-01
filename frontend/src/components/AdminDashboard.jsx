@@ -358,7 +358,7 @@ const AdminDashboard = () => {
                   </CardTitle>
                   <CardDescription>View and manage employee attendance</CardDescription>
                 </div>
-                <Select value={selectedEmployee || undefined} onValueChange={setSelectedEmployee}>
+                <Select value={selectedEmployee || ""} onValueChange={setSelectedEmployee}>
                   <SelectTrigger className="w-64">
                     <SelectValue placeholder="Filter by employee" />
                   </SelectTrigger>
